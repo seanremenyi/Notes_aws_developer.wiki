@@ -1,33 +1,55 @@
-Elastic Compute Cloud Secure Resizable compute capacity in the cloud (VM hosted in AWS)
+## Elastic Compute Cloud 
 
-pay only for what you use no wasted capacity
+Definition: Secure Resizable compute capacity in the cloud, it is essentially a VM hosted in AWS
 
-have servers in minutes (not in months) Grow and shrink as you need Select capacity you need now and not have to guess for the future
+Advantages:
+- You pay only for what you use, therefore no wasted capacity
+- You are able to spin up servers in minutes (not in months as it traditionally was) 
+- Can grow and shrink as you need 
 
-Pricing options: On Demand
+### Pricing options: 
 
-pay by hour or second depending on the instance
-flexible
-low cost
-no upfront payment
-no long term commitment
-Good for short term/spikey/unpredicatable workloads but that you don't want to be interrupted
-Good for applications in deveopment/testing Reserved instance
-reserve for 1 or 3 years. 72% discount (Regional, if you reserve 10 instances in one region but want to spin up one in another region, it won't count as part of your rservation and you will have to pay extra)
-Great for predicatable usage
-Good for specific capacity requirements
-good if you can pay up front (cheaper! Woohoo!)
-Standard: up to 72% off on-demand (supposedly), Cons: What if demand changes and you need to upgrade
-Convertible: up to 54% off on -demand can be changed to a different reserved instance of equal or greater value
-Scheduled: launch within a time window you define. if you want only in a time frame, predicatable time you know Spot
-purchase unused capacity. Discount up to 90%.
-price fluctuates
-You set a maximum price you are willing to pay. If cost exceeds that price, instance can be terminated or hibernated
-Not suitable for every applications
-Good for flexible start/end times
-Applications only feasible if you don't have large computing costs
-good for urgent jobs
-image rendering/calculations Dedicated
+#### On Demand
+- You can pay by hour or second depending on the instance
+- flexible
+- low cost
+- no upfront payment
+- no long term commitment
+- Good for short term/spikey/unpredictable workloads but that you don't want to be interrupted
+- Good for applications in development/testing 
+
+#### Reserved instance
+- reserve for 1 or 3 years 
+- 72% discount 
+- Regional, if you reserve 10 instances in one region but want to spin up one in another region, it won't count as part of your reservation and you will have to pay extra
+- Great for predictable usage
+- Good for specific capacity requirements
+- good if you can pay up front (cheaper! Woohoo!)
+
+##### Reserved instance, Standard: 
+- up to 72% off on-demand
+- Cons: What if demand changes and you need to upgrade
+
+##### Reserved instance, Convertible: 
+- up to 54% off on-demand can be changed to a different reserved instance of equal or greater value
+
+##### Reserved instance, Scheduled: 
+- launch within a time window you define 
+- if you want only in a time frame
+- predictable time you know 
+
+#### Spot:
+- purchase unused capacity
+- discount up to 90%.
+- price fluctuates
+- You set a maximum price you are willing to pay. If cost exceeds that price, instance can be terminated or hibernated
+- Not suitable for every applications
+- Good for flexible start/end times
+- Applications only feasible if you don't have large computing costs
+- good for urgent jobs
+- Use cases: image rendering/calculations 
+
+#### Dedicated
 Physical server dedicated for YOUR use.
 Most expensive
 Great for compliance/regulatory requiremnts
