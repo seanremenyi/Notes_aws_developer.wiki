@@ -68,7 +68,7 @@ Advantages:
 - Grouped by capabilities like cpu, memory, storage grouped in "families" (awww cute)
 - Requirements, select type based on the requirements of your application that you plan on running on it
 
-#### Family General Purpose:
+#### General Purpose:
 _AWS says_
 - provides balance of compute/memory and network resources
 - recommended: small and medium databases, data processing tasks that require additional memory, caching fleets and or for running backend servers for SAP, Microsoft Sharepoint and other enterprise applications
@@ -120,4 +120,4 @@ _AWS says_
 - Recommend D instances for running large-scale data-warehouse or parallel file systems
 
 ### AMI 
-- Amazon machine image includes OS, utilities/libraries
+- EC2s use Amazon machine image (AMIs) which includes OS, utilities/libraries
