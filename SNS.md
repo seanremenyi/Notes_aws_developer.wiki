@@ -1,0 +1,11 @@
+Simple Notification Service A web service that makes it easy to set up, operate and send notifications from the cloud
+
+Messages sent from an application can be immediately delivered to subscribers or other applications Basically a notification service
+
+Can create Push notifications to devices (e.g. apple, google, fire os, windows, android) SMS and Email: SMS test messages or email to Amazon simple queue service(SQS) queues or any HTTP endpoint Lambda: Trigger Lambda functions to process the information in the message, publish to another SNS topic or send the messages to another AWS service Uses a pub-sub model: Publish and subscribe model: Applications publish or push messages to a topic Subscribers receive messages from a topic
+
+Notifications are delivered using a push mechanism that eliminates the need to periodically check or poll for new information and updates Its an access point, allowing recipients to subscribe to, and receive identical copies of the same notification SNS delivers appropriately-formatted copies of the message to each subscriber (whether it's iOS, Android, SMS, etc.) Durable Storage Prevents messagese from being lost All messages to SNS are stored redundantly across multiple AZs Instantaneous: Instantaneous, push-based delivery (no polling) Simple: Simple APIs and easy integration with applications Flexible: Flexible message delivery over multiple transport protocols Inexpensive: Inexpensive, pay-as-you-go model, no upfront cotsts Easy to configure: Web Based AWS Management Console offers the simplicity of a point and click interface Managed Service: With all the high availability and durability features for a production environemt highly available notification service that allows us to send push notifications from the cloud supports text messages, email, SQS queues or any HTTP endpoint Pub-sub model whereby users subscribe to topics. Push mechanism rather than a pull (or poll mechanism)
+
+SNS: messaged service SNS push based think push notifications
+
+SQS Also messaging service, held in a queue instead of delivevring SQS pull-based (polling) Think polling the queue for messages
