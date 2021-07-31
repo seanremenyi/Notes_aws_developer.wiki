@@ -1,0 +1,5 @@
+Provide a visual interface for serverless applications, which enables you to build, and run serverless applications as a series of steps. Each step in your application executes in order, as defined by your business logic The output of one steap can be the input of the next step Applications can have many Lambda functions, This helps manage the logic of your application. Including sequencing, error handling, retry logic so your application executes in order and as expected. Step functions also loge the state of each step so when things go wrong you can diagnose and debug the problems quickly State machines (a workflow) consisting of tasks (a single step in the workflow)
+
+Visualize. Great way to visualize your serverless application
+Automate. Step functions automatically trigger and track each step. The output of one step is often the input to the next.
+Logging. Step functions log the state of each step, so if something goes wrong you can track what went wrong and where
