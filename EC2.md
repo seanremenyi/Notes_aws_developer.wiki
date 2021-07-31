@@ -50,65 +50,74 @@ Advantages:
 - Use cases: image rendering/calculations 
 
 #### Dedicated
-Physical server dedicated for YOUR use.
-Most expensive
-Great for compliance/regulatory requiremnts
-Licensing (which desn't support cloud deployments)
-can purchase as on-deman or reserved
-Savings Plans
+- Physical server dedicated for YOUR use.
+- Most expensive
+- Great for compliance/regulatory requiremnts
+- Licensing
+- can purchase as on-deman or reserved
 
-save up to 72% regardless of type/region
-Commit to 1 or 3 years use of specific compute power (calculated in $ per hour)
-also covers Lbda, fargate, serverless technologies as well as ec2
-Pricing Calculator: great for estimating costs Turn off if you no longer need a service
+#### Savings Plans
+- save up to 72% regardless of type/region
+- Commit to 1 or 3 years use of specific compute power (calculated in $ per hour)
+- also covers Lambda, fargate, serverless technologies as well as ec2
+- Pricing Calculator: great for estimating costs Turn off if you no longer need a service
 
-Instance types
+### Instance types
 
-Hardware type determines the hardware of the host for the instance
-Capabilities (Cpu, memory, storage grouped in "families" awww cute)
-Requirements, select type based on the requirements of your application that you plan on running on it
-Family General Purpose:
+- Hardware type determines the hardware of the host for the instance
+- Grouped by capabilities like cpu, memory, storage grouped in "families" (awww cute)
+- Requirements, select type based on the requirements of your application that you plan on running on it
 
-type t AWS says
-provides balance of compute/memory and network resources
-recommended: small and medium databases, dataprocessing tasks that require additional memory, caching fleets and or for running backend servers for SAP, Microsoft Sharepoint and other enterpricse applications
-Instance name: t2, t is type and number is generation
+#### Family General Purpose:
+_AWS says_
+- provides balance of compute/memory and network resources
+- recommended: small and medium databases, data processing tasks that require additional memory, caching fleets and or for running backend servers for SAP, Microsoft Sharepoint and other enterprise applications
+- Instance name: t2, t is type and number is generation
 
-Micro Instance: -type t3.micro AWS says:
+#### Micro Instances: 
+_AWS says_
+- type t3.micro
+- eligible for free tier for the first 12 months of your account, 750 hours of micro insances each month
+- great for starting out
+- if you exceed then pay as you go
+- low cost/low throughput or small applications
 
-eligible for free tier for the first 12 months of your account, 750 hours of micro insances each month
-great for starting out
-if you exceed then pay as you go
-low cost/low throughput or small applications
-Compute optimized:
+#### Compute optimized:
+_AWS says_
+- type C
+- higher ratio of vCPU to memory than other families
+- Recommend for running CPU-bound scale out applications. applications include high traffic front end fleets, on-demand batch processing, distributed analytics, web servers, batch processing and high performance science and engineering applications
 
-type C AWS says:
-higher ratio of vCPU to memory than other families
-Recommend for running CPU-bound scale out applications. applications include high traffic front end fleets, on-demand batch processing, distributed analytics, web servers, batch processing and high performance science and engineering applications
-FPGA (field programmable gate arrays):
+#### FPGA (field programmable gate arrays):
+_AWS says_
+- type f
+- can be programmed to create application specific hardware acceleration, along with high CPU performance, large memory and high network bandwidth for applications requiring massively parallel processing power such as genomics, data analytics, video processing and financial computing
+- example accelerate analytics on trading
 
-type f AWS says:
-can be programmed to create application specific hardware acceleration, along with high CPU performance, large memore and high network bandwitdh for applications requiring massively paralel processing power such as denomics, data analytics, video processing and financial computing
-example accelerate analytics on trading
-GPU (graphics processing units)
+#### GPU (graphics processing units)
+_AWS says_
+- type g and p
+- high CPU and network performance for applications benefitting from highly parallelized processing, including 3D graphics, HPC, rendering, and media processing applications
 
-type g and p AWS says:
-high CPU and network performance for applications benefitting from highly parallelized processing, including 3D graphics, HPC, rendering, and media processing applications
-Machine learning ASIC (application specific integrated circuit):
+#### Machine learning ASIC (application specific integrated circuit):
+_AWS says_
+- type inf (inferenture)
+- powered by chips custom built by AWS
+- optimized for machine learning applications such as image recog, speech recog, natural language processing and personalization
 
-type inf (inferenture) Aws says:
-powered by chips custom built by AWS
-optimized for machine learning applications such as image recog, speech recog, natural language processing and personalization
-Memory optimizes:
+#### Memory optimizes:
+_AWS says_
+- type r, x and z
+- Memory optimized
+- lowest cost per GB of RAM among ec2 types
+- Recommended for database application, memcached and other distributed cases and larger deployments of enterprise applications like SAP and Microsoft Sharepoint
 
-type r, x and z AWS says:
-Memory optimized
-lowest cost per GB of RAM among ec2 types
-Recommended for database application, memcached and other distributed cases and larger deployments of enterprise applications like SAP and Microsoft Sharepoint
-Storage Optimized:
+#### Storage Optimized:
+_AWS says_
+- type d, i and h
+- Provides direct-attached storage options optimized for applications with specific I/O and storage capacity requirements.
+- Recommend I instances for NoSQL database which benefit from very high random I/O performance, low request latency of direct-attached NVMe SSDs
+- Recommend D instances for running large-scale data-warehouse or parallel file systems
 
-type d, i and h Aws says:
-Provides direct-attahed storage options optimized for applications ith specific I/O and storage capacity requirements.
-Recommend I instances for NoSQL database which benefit from very high random I/O performance, low request latency of direct-attached NVMe SSDs
-Recommend D instances for running large-scale data-warehouse or parallel file systems
-AMI - Amazon machine image includes OS, utilities/libraries
+### AMI 
+- Amazon machine image includes OS, utilities/libraries
